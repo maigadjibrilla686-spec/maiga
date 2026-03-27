@@ -1,0 +1,58 @@
+{
+  "placeholderImages": [
+    {
+      "id": "main-logo",
+      "description": "Logo officiel MAIGA MULTI CREATOR SERVICE",
+      "imageUrl": "/logo.png",
+      "imageHint": "company logo brand"
+    },
+    {
+      "id": "main-poster",
+      "description": "Affiche officielle MMCS 1",
+      "imageUrl": "/affiche.png",
+      "imageHint": "advertising poster"
+    },
+    {
+      "id": "secondary-poster",
+      "description": "Affiche officielle MMCS 2",
+      "imageUrl": "/affiche2.png",
+      "imageHint": "business poster"
+    },
+    {
+      "id": "third-poster",
+      "description": "Affiche officielle MMCS 3",
+      "imageUrl": "/affiche3.png",
+      "imageHint": "advertising billboard"
+    },
+    {
+      "id": "fourth-poster",
+      "description": "Affiche officielle MMCS 4",
+      "imageUrl": "/affiche4.png",
+      "imageHint": "creative advertising"
+    },
+    {
+      "id": "fifth-poster",
+      "description": "Affiche officielle MMCS 5",
+      "imageUrl": "/affiche5.png",
+      "imageHint": "marketing design"
+    },
+    {
+      "id": "portfolio-grid-1",
+      "description": "Réalisation de Logo Moderne",
+      "imageUrl": "https://picsum.photos/seed/design1/500/500",
+      "imageHint": "modern logo"
+    },
+    {
+      "id": "portfolio-grid-2",
+      "description": "Enseigne Lumineuse Bamako",
+      "imageUrl": "https://picsum.photos/seed/signage/500/500",
+      "imageHint": "neon signage"
+    },
+    {
+      "id": "portfolio-grid-3",
+      "description": "Impression Textile",
+      "imageUrl": "https://picsum.photos/seed/textile/500/500",
+      "imageHint": "tshirt design"
+    }
+  ]
+}

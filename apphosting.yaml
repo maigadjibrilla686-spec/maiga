@@ -1,0 +1,12 @@
+
+# Paramètres pour configurer le backend Firebase App Hosting.
+# ID du projet : studio-8337523846-24a72
+
+runConfig:
+  maxInstances: 1
+  memory: 512Mi
+
+# Configuration Next.js standard
+env:
+  - variable: NEXT_PUBLIC_PROJECT_NAME
+    value: "MAIGA MULTI CREATOR SERVICE"
